@@ -125,26 +125,4 @@ npx wrangler tail
 
 All admin routes require `x-admin-key` (or `?key=` for the dashboard's fetch).
 
-## Notes & limitations
 
-- Pricing table in `src/pricing.js` is prefix-matched per model family; update
-  it if provider prices change.
-- One in-flight request can exceed a limit by its own cost (enforce-then-meter
-  tolerance); a streaming-aware pre-estimation layer would tighten this.
-- Multi-provider support (OpenAI adapter) is a straight extension: the ledger
-  is provider-agnostic — only the forwarding step and pricing table change.
-- Cloudflare Workers was chosen for deployment speed and globally consistent
-  Durable Object state. The same code maps 1:1 to AWS: Lambda + API Gateway
-  for the proxy, DynamoDB (conditional writes) for the ledger.
-
-## Submission checklist (per the assessment brief)
-
-- [ ] Zip this folder (exclude `node_modules/`) — do **not** publish to
-      GitHub/LinkedIn/social media (explicitly prohibited by the brief).
-- [ ] 5–8 min video: demo first (dashboard + `demo/demo.sh` running), then
-      architecture walk-through.
-- [ ] PDF write-up: problem, architecture diagram, how it works, comparison
-      to market tools (LiteLLM budgets, Helicone, provider-native spend
-      limits) and what this adds (session-level budgets, model substitution
-      as governance, runaway pause with human-in-the-loop resume).
-- [ ] Include README + `deploy.sh` so reviewers can verify independently.
