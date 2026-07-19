@@ -128,6 +128,8 @@ All admin routes require `x-admin-key` (or `?key=` for the dashboard's fetch).
 
 <img width="1839" height="1004" alt="image" src="https://github.com/user-attachments/assets/2f9a66c0-bac7-42f9-a71f-1b426d628198" />
 <img width="1841" height="405" alt="image" src="https://github.com/user-attachments/assets/6fe7bd51-edf3-438a-9328-b1bc1aa8a2e5" />
+<img width="1841" height="965" alt="image" src="https://github.com/user-attachments/assets/7a93c40a-de02-4819-829e-c02fcb0c8868" />
+
 
 
 
